@@ -122,7 +122,7 @@ Telco-Customer-Churn-Prediction/
 
 ## 👨‍💻 Author
 
-**Sivarama Krishnan. A**
+**Bhavesh.G**
 
 BCA Student
 
